@@ -1,0 +1,10 @@
+print("Welcome to the tip calculator!")
+bill = float(input("What was the total bill? Rs."))
+tip = float(input("What percentage tip would you like to give? 10 12 15?"))
+people = int(input("How many people to split the bill?"))
+fn_tip= 1+(tip/100)
+final= float((bill / people)*fn_tip)
+#final= tip/100*bill+bill
+print("Your bill tip could be:"+ str(final))
+
+#1+0.12format for extra tip
